@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.modforge.commandrules.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CommandRulesModMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-mogg333k",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Server-side Fabric mod adding /multiplier and /mobmulti commands to control runtime drop multipliers for block and mob item drops.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-mogg333k/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "command-rules-mogg333k.mixins.json"
+  ]
+}
